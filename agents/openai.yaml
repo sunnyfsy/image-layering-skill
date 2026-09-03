@@ -1,0 +1,4 @@
+interface:
+  display_name: "图片分层skill"
+  short_description: "按 GPT Image 2 白底重绘、文字重建与 JSON Bridge 流程将图片转为分层 PSD"
+  default_prompt: "请使用 $image-layering-skill，将我上传的图片重建为分层 PSD，保留可编辑文字，最终只交付一个 PSD 文件。"
