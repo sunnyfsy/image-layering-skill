@@ -1,0 +1,17 @@
+# 由 sync-skills-all.ps1 维护
+备份/
+__pycache__/
+node_modules/
+.venv/
+venv/
+dist/
+build/
+.pytest_cache/
+*.bak
+*.bak-*
+*.tar.gz
+*.zip
+*.7z
+*.rar
+.DS_Store
+*.tmp

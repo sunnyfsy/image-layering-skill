@@ -1,6 +1,6 @@
 ---
 name: image-layering-skill
-description: "图片分层skill：使用内置 GPT Image 2 原位隔离重绘非文字元素，再经白底透明化、逐行文字重建和 JSON Bridge 合成分层 PSD。用于用户说“图片分层skill”“图片分层”“图片转 PSD”，或要求按 GPT Image 2 白底元素流程重建可编辑 Photoshop 文件；不用于单纯抠图或编辑已有 PSD。"
+description: "图片分层skill：使用内置 GPT Image 2 原位隔离重绘非文字元素，再经白底透明化、逐行文字重建和 JSON Bridge 合成分层 PSD。用于用户说“图片分层skill”“图片分层”“重绘PS”“图片转 PSD”，或要求按 GPT Image 2 白底元素流程重建可编辑 Photoshop 文件；不用于单纯抠图或编辑已有 PSD。"
 ---
 
 # 图片分层skill
